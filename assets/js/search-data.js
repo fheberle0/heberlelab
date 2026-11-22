@@ -760,6 +760,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/mississippi-chicken/";
+            },},{id: "recipes-easy-morning-glory-muffins",
+          title: 'Easy Morning Glory Muffins',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/morning-glory-muffins/";
             },},{id: "recipes-old-fashioned-beef-stew",
           title: 'Old-Fashioned Beef Stew',
           description: "",
