@@ -895,6 +895,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/swedish-meatballs-kottbullar/";
+            },},{id: "recipes-sweet-potato-red-lentil-stew",
+          title: 'Sweet Potato Red Lentil Stew',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/sweet-potato-red-lentil-stew/";
             },},{id: "recipes-crispy-waffles",
           title: 'Crispy Waffles',
           description: "",
