@@ -830,6 +830,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/potatoes-peas-mimi/";
+            },},{id: "recipes-pressure-cooker-italian-chicken",
+          title: 'Pressure Cooker Italian Chicken',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/pressure-cooker-italian-chicken/";
             },},{id: "recipes-red-enchilada-sauce",
           title: 'Red Enchilada Sauce',
           description: "",
