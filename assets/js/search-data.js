@@ -730,6 +730,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/lentil-tomato-soup/";
+            },},{id: "recipes-medenki-bulgarian-honey-cookies",
+          title: 'Medenki (Bulgarian Honey Cookies)',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/medenki-bulgarian-honey-cookies/";
             },},{id: "recipes-microwave-chocolate-pudding-cake",
           title: 'Microwave Chocolate Pudding Cake',
           description: "",
