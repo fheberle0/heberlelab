@@ -510,6 +510,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/beef-enchiladas/";
+            },},{id: "recipes-best-beef-chili",
+          title: 'Best Beef Chili',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/best-beef-chili/";
             },},{id: "recipes-the-best-beef-stroganoff",
           title: 'The Best Beef Stroganoff',
           description: "",
