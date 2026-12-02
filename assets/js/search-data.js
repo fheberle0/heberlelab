@@ -490,6 +490,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/baked-lemon-pudding/";
+            },},{id: "recipes-baked-mac-and-cheese-extra-creamy",
+          title: 'Baked Mac and Cheese (Extra Creamy)',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/baked-mac-and-cheese/";
             },},{id: "recipes-banana-pancakes",
           title: 'Banana Pancakes',
           description: "",
