@@ -603,3 +603,6 @@ body {
   font-style: italic;
   padding: 0.5rem 0 1rem;
 }
+
+/* Keep header link labels on one line; the nav group wraps instead. */
+.rb-header .rb-home-link { white-space: nowrap; }
