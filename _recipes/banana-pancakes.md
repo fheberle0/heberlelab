@@ -46,8 +46,8 @@ ingredients:
     section: Pancakes
   - item: milk
     item_sv: mjölk
-    amount_us: "1 cup plus 2 tbsp"
-    unit_us: ""
+    amount_us: "1 1/8"
+    unit_us: cup
     amount_metric: "270"
     unit_metric: ml
     section: Pancakes
@@ -67,7 +67,7 @@ ingredients:
     section: Pancakes
   - item: vegetable oil
     item_sv: matolja
-    amount_us: "1 to 2"
+    amount_us: "1-2"
     unit_us: tbsp
     amount_metric: "15-30"
     unit_metric: ml

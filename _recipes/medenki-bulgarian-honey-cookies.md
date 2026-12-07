@@ -26,8 +26,8 @@ ingredients:
     section: Dough
   - item: vegetable oil (1 Bulgarian tea cup, about 200 ml)
     item_sv: matolja (1 tekopp, ca 2 dl)
-    amount_us: "3/4"
-    unit_us: cup plus 1 1/2 tbsp
+    amount_us: "7/8"
+    unit_us: cup
     amount_metric: "200"
     unit_metric: ml
     section: Dough
@@ -43,7 +43,7 @@ ingredients:
     section: Dough
   - item: sour milk or plain yogurt (1 small coffee cup)
     item_sv: filmjölk eller naturell yoghurt (1 kaffekopp)
-    amount_us: "1/3 to 1/2"
+    amount_us: "1/3-1/2"
     unit_us: cup
     amount_metric: "80-100"
     unit_metric: ml

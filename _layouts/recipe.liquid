@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{% if page.bilingual %}en{% else %}en{% endif %}">
+<html lang="{% if page.default_lang == 'bg' %}bg{% else %}en{% endif %}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,7 +16,7 @@
 
 <div class="rb-timer-bar" aria-live="polite"></div>
 
-<main class="rb-recipe" data-base-servings="{{ page.servings | default: 4 }}">
+<main class="rb-recipe{% if page.default_lang == 'bg' %} rb-bg-mode{% endif %}{% if page.default_unit == 'metric' %} rb-metric-mode{% endif %}" data-base-servings="{{ page.servings | default: 4 }}">
 
   <div class="rb-kurbits-divider" aria-hidden="true">
     <span class="rb-leaf rb-leaf-gold"></span>
@@ -59,14 +59,14 @@
     {% endif %}
 
     <div class="rb-control-group rb-unit-toggle" role="group" aria-label="Units">
-      <button type="button" class="rb-toggle-btn is-active" data-unit="us">US</button>
-      <button type="button" class="rb-toggle-btn" data-unit="metric">Metric</button>
+      <button type="button" class="rb-toggle-btn{% unless page.default_unit == 'metric' %} is-active{% endunless %}" data-unit="us">US</button>
+      <button type="button" class="rb-toggle-btn{% if page.default_unit == 'metric' %} is-active{% endif %}" data-unit="metric">Metric</button>
     </div>
 
     {% if page.bilingual %}
     <div class="rb-control-group rb-lang-toggle" role="group" aria-label="Language">
-      <button type="button" class="rb-toggle-btn is-active" data-lang="en">English</button>
-      <button type="button" class="rb-toggle-btn" data-lang="bg">Български</button>
+      <button type="button" class="rb-toggle-btn{% unless page.default_lang == 'bg' %} is-active{% endunless %}" data-lang="en">English</button>
+      <button type="button" class="rb-toggle-btn{% if page.default_lang == 'bg' %} is-active{% endif %}" data-lang="bg">Български</button>
     </div>
     {% endif %}
 
@@ -83,6 +83,15 @@
   <p class="rb-source">
     Adapted from
     {% if page.source.url %}<a href="{{ page.source.url }}" target="_blank" rel="noopener">{{ page.source.name }}</a>{% else %}{{ page.source.name }}{% endif %}
+  </p>
+  {% endif %}
+
+  {% if page.original_photo %}
+  <p class="rb-original-photo">
+    <a href="{{ page.original_photo | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ page.original_photo | relative_url }}" alt="Original handwritten recipe" loading="lazy">
+      <span><span class="rb-lang-en">Original handwritten recipe</span>{% if page.bilingual %} <span class="rb-lang-bg">Оригинална ръкописна рецепта</span>{% endif %}</span>
+    </a>
   </p>
   {% endif %}
 

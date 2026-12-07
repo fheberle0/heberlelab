@@ -140,7 +140,7 @@ ingredients:
     section: Mashed potatoes
   - item: warm milk
     item_sv: varm mjölk
-    amount_us: "2/3 to 3/4"
+    amount_us: "2/3-3/4"
     unit_us: cup
     amount_metric: "150-200"
     unit_metric: ml
