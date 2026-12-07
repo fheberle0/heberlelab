@@ -89,7 +89,7 @@
   {% if page.original_photo %}
   <p class="rb-original-photo">
     <a href="{{ page.original_photo | relative_url }}" target="_blank" rel="noopener">
-      <img src="{{ page.original_photo | relative_url }}" alt="Original handwritten recipe" loading="lazy">
+      <img src="{{ page.original_photo | relative_url }}" alt="Original handwritten recipe" loading="lazy" width="72" height="96" style="width:72px;height:96px;max-width:72px;object-fit:cover;object-position:top;border-radius:4px;border:1px solid rgba(0,0,0,0.15);">
       <span>Original handwritten recipe{% if page.bilingual %} · Оригинална ръкописна рецепта{% endif %}</span>
     </a>
   </p>
