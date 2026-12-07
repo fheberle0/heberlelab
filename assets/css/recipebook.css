@@ -606,3 +606,9 @@ body {
 
 /* Keep header link labels on one line; the nav group wraps instead. */
 .rb-header .rb-home-link { white-space: nowrap; }
+
+/* Thumbnail link to a photo of the original handwritten recipe. */
+.rb-original-photo { margin: 0.5rem 0 1rem; }
+.rb-original-photo a { display: inline-flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--rb-walnut-soft); font-size: 0.85rem; }
+.rb-original-photo img { width: 72px; height: 96px; object-fit: cover; object-position: top; border-radius: 4px; border: 1px solid rgba(0,0,0,0.15); }
+.rb-original-photo a:hover span { text-decoration: underline; }

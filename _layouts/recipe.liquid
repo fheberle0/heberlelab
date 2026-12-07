@@ -90,7 +90,7 @@
   <p class="rb-original-photo">
     <a href="{{ page.original_photo | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ page.original_photo | relative_url }}" alt="Original handwritten recipe" loading="lazy">
-      <span><span class="rb-lang-en">Original handwritten recipe</span>{% if page.bilingual %} <span class="rb-lang-bg">Оригинална ръкописна рецепта</span>{% endif %}</span>
+      <span>Original handwritten recipe{% if page.bilingual %} · Оригинална ръкописна рецепта{% endif %}</span>
     </a>
   </p>
   {% endif %}
