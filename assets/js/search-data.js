@@ -590,6 +590,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/chocolate-orange-marble-loaf/";
+            },},{id: "recipes-chocolate-pie",
+          title: 'Chocolate Pie',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/chocolate-pie-sholkoladov-pai/";
             },},{id: "recipes-chocolate-raspberry-loaf",
           title: 'Chocolate Raspberry Loaf',
           description: "",
@@ -610,6 +615,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/cornish-hen-stuffing/";
+            },},{id: "recipes-cream-roll",
+          title: 'Cream Roll',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/cream-roll-smetanovo-rulo/";
             },},{id: "recipes-creamy-spicy-tomato-beans-and-greens",
           title: 'Creamy, Spicy Tomato Beans and Greens',
           description: "",
