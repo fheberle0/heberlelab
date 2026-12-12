@@ -670,6 +670,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/ground-beef-tacos/";
+            },},{id: "recipes-swedish-oat-porridge-havregrynsgröt",
+          title: 'Swedish Oat Porridge (Havregrynsgröt)',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/havregrynsgrot-swedish-oat-porridge/";
             },},{id: "recipes-homemade-green-enchilada-sauce",
           title: 'Homemade Green Enchilada Sauce',
           description: "",
