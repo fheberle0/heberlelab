@@ -735,6 +735,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/instant-pot-smoky-paprika-pork-stew/";
+            },},{id: "recipes-korv-stroganoff-swedish-sausage-stroganoff-with-basmati-rice",
+          title: 'Korv Stroganoff (Swedish Sausage Stroganoff) with Basmati Rice',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/korv-stroganoff-swedish-sausage-stroganoff/";
             },},{id: "recipes-lemon-butter-salmon-with-rice",
           title: 'Lemon Butter Salmon with Rice',
           description: "",
