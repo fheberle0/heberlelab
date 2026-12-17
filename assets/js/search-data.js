@@ -540,6 +540,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/boom-boom-sauce-copycat/";
+            },},{id: "recipes-butter-chicken-murgh-makhani-no-tandoor",
+          title: 'Butter Chicken (Murgh Makhani) – No Tandoor',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/butter-chicken-murgh-makhani/";
             },},{id: "recipes-butterscotch-chip-cookies",
           title: 'Butterscotch Chip Cookies',
           description: "",
