@@ -195,9 +195,9 @@ Pan J, Cheng X, Monticelli L, Heberle FA, Kučerka N, Tieleman DP, Katsaras J. 2
 
 Heftberger P, Kollmitzer B, Heberle FA, Pan J, Rappolt M, Amenitsch H, Kučerka N, Katsaras J, Pabst G. 2014. [Global small-angle X-ray scattering data analysis for multilamellar vesicles: The evolution of the scattering density profile model](https://pubmed.ncbi.nlm.nih.gov/24587787/). _Journal of Applied Crystallography_ 47:173-180.
 
-Heberle FA, Petruzielo RS, Goh SL, Konyakhina TM, Ackerman DG, Amazon JJ, Feigenson GW. 2014. [Liposome-Based Models for Membrane Rafts: Methodology and Applications](https://doi.org/10.1201/b16617-12). In _Liposomes, Lipid Bilayers and Model Membranes: From Basic Research to Application_. G. Pabst, editor. CRC Press. Boca Raton, FL.
+Heberle FA, Petruzielo RS, Goh SL, Konyakhina TM, Ackerman DG, Amazon JJ, Feigenson GW. 2014. [Liposome-Based Models for Membrane Rafts: Methodology and Applications](https://doi.org/10.1201/b16617-12). In _Liposomes, Lipid Bilayers and Model Membranes: From Basic Research to Application_. G. Pabst, N. Kučerka, M.-P. Nieh, and J. Katsaras, editors. CRC Press. Boca Raton, FL, pp. 143-165.
 
-Pan J, Kučerka N, Nieh M-P, Heberle FA, Drazba P, Katsaras J. 2014. [Lipid Diversity and Its Implications For Membrane Organization](https://doi.org/10.1201/b16617-11). In _Liposomes, Lipid Bilayers and Model Membranes: From Basic Research to Application_. G. Pabst, editor. CRC Press. Boca Raton, FL.
+Pan J, Kučerka N, Nieh M-P, Heberle FA, Drazba P, Katsaras J. 2014. [Lipid Diversity and Its Implications For Membrane Organization](https://doi.org/10.1201/b16617-11). In _Liposomes, Lipid Bilayers and Model Membranes: From Basic Research to Application_. G. Pabst, N. Kučerka, M.-P. Nieh, and J. Katsaras, editors. CRC Press. Boca Raton, FL.
 
 ---
 
