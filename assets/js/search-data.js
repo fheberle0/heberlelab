@@ -630,6 +630,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/creamy-spicy-tomato-beans-greens/";
+            },},{id: "recipes-creamy-tomato-soup",
+          title: 'Creamy Tomato Soup',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/creamy-tomato-soup-natashas-kitchen/";
             },},{id: "recipes-double-strawberry-sugar-cookies",
           title: 'Double Strawberry Sugar Cookies',
           description: "",
