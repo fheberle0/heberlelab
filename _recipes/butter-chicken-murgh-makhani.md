@@ -190,6 +190,34 @@ ingredients:
     item_sv: salt
     amount_us: to taste
     section: Sauce
+  - item: basmati rice
+    item_sv: basmatiris
+    amount_us: "1 1/2"
+    unit_us: cups
+    amount_metric: "3.75"
+    unit_metric: dl
+    section: Basmati rice
+  - item: water
+    item_sv: vatten
+    amount_us: "2 1/4"
+    unit_us: cups
+    amount_metric: "5.6"
+    unit_metric: dl
+    section: Basmati rice
+  - item: salt
+    item_sv: salt
+    amount_us: "3/4"
+    unit_us: tsp
+    amount_metric: "3.75"
+    unit_metric: ml
+    section: Basmati rice
+  - item: butter (optional)
+    item_sv: smör (valfritt)
+    amount_us: "1 1/2"
+    unit_us: tsp
+    amount_metric: "7"
+    unit_metric: g
+    section: Basmati rice
   - item: cold butter, to finish
     item_sv: kallt smör, att avsluta med
     amount_us: "2"
@@ -208,8 +236,8 @@ ingredients:
     item_sv: hackad färsk koriander, att servera med
     amount_us: to serve
     section: To finish
-  - item: cooked basmati rice, to serve (see the rice in the Korv Stroganoff recipe) or naan
-    item_sv: kokt basmatiris att servera med (se riset i receptet Korv Stroganoff) eller naanbröd
+  - item: naan bread, optional
+    item_sv: naanbröd, valfritt
     amount_us: to serve
     section: To finish
 steps:
@@ -222,15 +250,19 @@ steps:
   - text: Stir in the tomato purée and cook for 1–2 minutes until it darkens. Add the crushed tomatoes, water, sugar and a good pinch of salt. Simmer for 12–15 minutes, stirring now and then, until thick and the oil begins to separate at the edges.
     timer_minutes: 12
   - text: Blend the sauce smooth with a stick blender (or in a blender) for the restaurant-style texture. Return it to the pan if you used a blender.
+  - text: "Rice (start about 30 minutes before serving, while the sauce simmers): Rinse the basmati in a sieve under cold water until the water runs almost clear, about 1 minute. Drain well."
+  - text: "Rice: Combine the rice, water, salt and butter in a wide saucepan with a tight lid. Bring to a boil, stir once, cover, and turn the heat to the lowest setting. Cook 12–14 minutes without lifting the lid, then remove from the heat and leave covered for 10 minutes before fluffing with a fork. If the grains are still firm in the middle, sprinkle over 2 tbsp water, cover, and steam on low for 3–5 minutes more."
+    timer_minutes: 12
   - text: Stir in the cream and bring back to a gentle simmer. Add the charred chicken together with any juices on the tray. Simmer gently for 8–10 minutes, until the chicken is cooked through (74 °C / 165 °F) and the sauce is thick enough to coat a spoon.
     timer_minutes: 8
-  - text: Off the heat, stir in the cold butter and the crushed fenugreek leaves. Taste and adjust the salt, chili and sugar. Serve over basmati rice or with naan, scattered with fresh coriander.
+  - text: Off the heat, stir in the cold butter and the crushed fenugreek leaves. Taste and adjust the salt, chili and sugar. Serve over the rice or with naan, scattered with fresh coriander.
 notes:
   - Best cut - boneless, skinless chicken thighs. They stay juicy through the grill and the sauce. Breast meat dries out easily, so if you use it, cut larger pieces, marinate for at least 4 hours, and skip the long simmer in the sauce.
   - The grilled, charred edges and smoked paprika stand in for the tandoor. Without them it tastes like a plain creamy tomato curry.
   - Kashmiri chili gives the colour and mild heat. The paprika and cayenne mix is a fair substitute. Kasuri methi (dried fenugreek leaves) is the signature butter chicken flavour. It is sold in Indian grocery shops and some larger supermarkets. If you cannot find it, leave it out rather than substituting.
   - For a thicker, richer sauce, stir in 2 tbsp ground almonds or cashews with the cream. For less richness, replace half the cream with milk.
   - The sauce reheats well, and the flavour is better the next day. It freezes for about 2 months.
+  - The rice is written for 1 1/2 cups, which feeds 4 generously with sauce. Rice timing does not scale with the servings control, so for a different amount adjust the cook time. Use a wide pot, and see the notes on the Korv Stroganoff page.
   - Not tested yet - adjust the salt, chili and sugar to taste, and tell me how it comes out.
   - The sauce method follows the korv stroganoff sauce - tomato purée fried first, then simmered, with cream, and finished with butter.
 ---

@@ -100,36 +100,36 @@ ingredients:
     section: Korv stroganoff
   - item: basmati rice
     item_sv: basmatiris
-    amount_us: "1"
-    unit_us: cup
-    amount_metric: "2.5"
+    amount_us: "1 1/2"
+    unit_us: cups
+    amount_metric: "3.75"
     unit_metric: dl
     section: Basmati rice
   - item: water
     item_sv: vatten
-    amount_us: "1 2/3"
+    amount_us: "2 1/4"
     unit_us: cups
-    amount_metric: "4"
+    amount_metric: "5.6"
     unit_metric: dl
     section: Basmati rice
   - item: salt
     item_sv: salt
-    amount_us: "1/2"
+    amount_us: "3/4"
     unit_us: tsp
-    amount_metric: "2.5"
+    amount_metric: "3.75"
     unit_metric: ml
     section: Basmati rice
   - item: butter (optional)
     item_sv: smör (valfritt)
-    amount_us: "1"
+    amount_us: "1 1/2"
     unit_us: tsp
-    amount_metric: "5"
+    amount_metric: "7"
     unit_metric: g
     section: Basmati rice
 steps:
   - text: "Rice: Rinse the basmati in a sieve under cold water until the water runs almost clear, about 1 minute. Drain well."
-  - text: "Rice: Combine the rice, water, salt and butter in a saucepan with a tight lid. Bring to a boil, stir once, cover, and turn the heat to very low. Cook for 10 minutes without lifting the lid, then remove from the heat and let it stand covered for 5 minutes. Fluff with a fork."
-    timer_minutes: 10
+  - text: "Rice: Combine the rice, water, salt and butter in a wide saucepan with a tight lid. Bring to a boil, stir once, cover, and turn the heat to the lowest setting. Cook 12–14 minutes (10 minutes if you cut the rice down to 1 cup) without lifting the lid, then remove from the heat and leave covered for 10 minutes (5 minutes for 1 cup) before fluffing with a fork. If the grains are still firm in the middle, sprinkle over 2 tbsp water, cover, and steam on low for 3–5 minutes more."
+    timer_minutes: 12
   - text: "Stroganoff: Brown the sausage strips in the butter and oil over medium-high heat for 4–5 minutes. Lift them out and set aside. Browning gives the sauce a deeper, savoury flavour."
   - text: "Soften the onion in the same pan for about 4 minutes."
     timer_minutes: 4
@@ -143,4 +143,5 @@ notes:
   - Based on the Scandi Kitchen version, reworked to be thicker and more savoury - flour and reduced cream instead of a milk and cornflour sauce, and no ketchup or sugar. This version has not been tested.
   - If the sauce is too thin, simmer a few minutes longer. If it gets too thick, loosen with a splash of water.
   - Basmati is the usual choice for restaurant-style rice; plain long-grain rice also works.
+  - Rice timing does not scale automatically with the servings control. A bigger batch holds more heat and takes longer to come back to a simmer, so the page is written for 1 1/2 cups, with the shorter times given for 1 cup. Use a wide pot so the rice sits in a shallow layer.
 ---
