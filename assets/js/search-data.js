@@ -770,6 +770,11 @@ ninja.data = [{
           description: "",
           section: "Recipes",handler: () => {
               window.location.href = "/recipebook/lentil-tomato-soup/";
+            },},{id: "recipes-madras-chicken-curry",
+          title: 'Madras Chicken Curry',
+          description: "",
+          section: "Recipes",handler: () => {
+              window.location.href = "/recipebook/madras-chicken-curry/";
             },},{id: "recipes-medenki-bulgarian-honey-cookies",
           title: 'Medenki (Bulgarian Honey Cookies)',
           description: "",
